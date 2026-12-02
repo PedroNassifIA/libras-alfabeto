@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "language": "Libras (Língua Brasileira de Sinais)",
+  "description": "Alfabeto manual (datilológico) da Libras: as 27 letras manuais, quais têm movimento e os pares de letras com diferença mínima de forma de mão.",
+  "order_convention": "Ordem do alfabeto latino, com Ç logo depois de C. É uma convenção deste dataset, não uma afirmação das fontes.",
+  "sources": [
+    {
+      "id": "ines-dicionario",
+      "kind": "official",
+      "title": "Dicionário da Língua Brasileira de Sinais (Versão 3)",
+      "publisher": "Instituto Nacional de Educação de Surdos (INES), Ministério da Educação; realização: Acessibilidade Brasil",
+      "url": "https://dicionario.ines.gov.br/",
+      "used_for": "Referência oficial para consultar os sinais da Libras. Linkado como \"Dicionário de Libras\" no portal do INES (https://www.gov.br/ines/pt-br/)."
+    },
+    {
+      "id": "lei-10436",
+      "kind": "official",
+      "title": "Lei nº 10.436, de 24 de abril de 2002",
+      "publisher": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm",
+      "used_for": "Reconhece a Libras como meio legal de comunicação e expressão."
+    },
+    {
+      "id": "batista-souza-2024",
+      "kind": "peer-reviewed",
+      "title": "Processos fonológicos na soletração manual em libras",
+      "authors": ["Clóvis Batista-Souza", "Cristiane Conceição Silva", "André Nogueira Xavier"],
+      "publisher": "Gradus - Revista Brasileira de Fonologia de Laboratório, v. 9, n. 1, 2024",
+      "url": "https://doi.org/10.47627/gradus.v9i1.190",
+      "used_for": "Número de letras (27), as sete letras com movimento e os pares com diferença mínima."
+    }
+  ],
+  "letters": [
+    {"letter": "A", "index": 1, "has_movement": false},
+    {"letter": "B", "index": 2, "has_movement": false},
+    {"letter": "C", "index": 3, "has_movement": false},
+    {"letter": "Ç", "index": 4, "has_movement": true},
+    {"letter": "D", "index": 5, "has_movement": false},
+    {"letter": "E", "index": 6, "has_movement": false},
+    {"letter": "F", "index": 7, "has_movement": false},
+    {"letter": "G", "index": 8, "has_movement": false},
+    {"letter": "H", "index": 9, "has_movement": true},
+    {"letter": "I", "index": 10, "has_movement": false},
+    {"letter": "J", "index": 11, "has_movement": true},
+    {"letter": "K", "index": 12, "has_movement": true},
+    {"letter": "L", "index": 13, "has_movement": false},
+    {"letter": "M", "index": 14, "has_movement": false},
+    {"letter": "N", "index": 15, "has_movement": false},
+    {"letter": "O", "index": 16, "has_movement": false},
+    {"letter": "P", "index": 17, "has_movement": false},
+    {"letter": "Q", "index": 18, "has_movement": false},
+    {"letter": "R", "index": 19, "has_movement": false},
+    {"letter": "S", "index": 20, "has_movement": false},
+    {"letter": "T", "index": 21, "has_movement": false},
+    {"letter": "U", "index": 22, "has_movement": false},
+    {"letter": "V", "index": 23, "has_movement": false},
+    {"letter": "W", "index": 24, "has_movement": false},
+    {"letter": "X", "index": 25, "has_movement": true},
+    {"letter": "Y", "index": 26, "has_movement": true},
+    {"letter": "Z", "index": 27, "has_movement": true}
+  ],
+  "minimal_pairs": [
+    {"letters": ["C", "O"], "feature": "contact", "description_pt": "ausência vs. presença de contato entre os dedos", "description_en": "no contact vs. contact between the fingers"},
+    {"letters": ["F", "T"], "feature": "thumb_position", "description_pt": "posição do polegar", "description_en": "thumb position"},
+    {"letters": ["M", "N"], "feature": "finger_count", "description_pt": "quantidade de dedos", "description_en": "number of fingers"},
+    {"letters": ["V", "W"], "feature": "finger_count", "description_pt": "quantidade de dedos", "description_en": "number of fingers"},
+    {"letters": ["U", "V"], "feature": "finger_spread", "description_pt": "adução vs. abdução dos dedos", "description_en": "fingers together vs. spread apart"},
+    {"letters": ["G", "Q"], "feature": "palm_orientation", "description_pt": "orientação da palma", "description_en": "palm orientation"}
+  ]
+}

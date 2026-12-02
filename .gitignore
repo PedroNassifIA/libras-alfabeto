@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Segredos e arquivos locais: nunca versionar
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+google-services.json
+local.properties
+secrets*
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
