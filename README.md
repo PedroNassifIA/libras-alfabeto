@@ -44,7 +44,7 @@ vira a letra sem acento (o acento não é representado) e o resto é ignorado.
 
 ## Instalar e testar
 
-Requer Python 3.9 ou mais novo. Não tem dependências.
+Requer Python 3.10 ou mais novo. Não tem dependências.
 
 ```bash
 pip install -e .
