@@ -7,7 +7,8 @@ biblioteca Python sem dependências. Cada dado cita a sua fonte.
 
 ## Por que existe
 
-O **Mãozinha** é um app Android, publicado na Google Play, que ensina o alfabeto manual da Libras. Este repositório
+Esta biblioteca vem do **Mãozinha**, um app Android que ensina o alfabeto manual da Libras, disponível na
+[Google Play](https://play.google.com/store/apps/details?id=br.com.neweraproduction.maozinha). Este repositório
 separa do app a parte que serve para qualquer pessoa: os dados do alfabeto, conferidos em fontes, com testes. Assim,
 outros apps, sites e materiais de aula podem usar a mesma base, e correções da comunidade surda e de intérpretes
 chegam a todos.
@@ -84,5 +85,6 @@ precisa citar uma fonte e manter os testes passando.
 source: the official dictionary published by **INES** (Brazil's National Institute for Deaf Education) as the
 reference for the language, and a 2024 peer-reviewed article for the alphabet data.
 
-It was split out of **Mãozinha**, an Android app on Google Play that teaches the Libras alphabet, so other apps,
+It comes from **Mãozinha**, an Android app that teaches the Libras alphabet, available on
+[Google Play](https://play.google.com/store/apps/details?id=br.com.neweraproduction.maozinha). It was split out so other apps,
 websites and teachers can reuse a checked, tested base. The app's own code is not included. MIT licensed.
